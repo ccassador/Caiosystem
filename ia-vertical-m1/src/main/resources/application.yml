@@ -1,0 +1,6 @@
+server:
+  port: 8082 # M2 está na 8081, M1 fica na 8082
+
+spring:
+  application:
+    name: ia-vertical-m1

@@ -1,0 +1,24 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: core-processual-m2
+
+  datasource:
+    # Substitua 'localhost:5432' se o seu banco estiver em outra porta
+    # 'legal_system_db' é o nome do banco que você deve criar no PostgreSQL
+    url: jdbc:postgresql://localhost:5432/legal_system_db
+    username: postgres
+    password: Hunt3r0!
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      # 'update' cria as tabelas automaticamente se elas não existirem
+      ddl-auto: update
+    show-sql: true # Mostra os comandos do banco no console do IntelliJ
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
